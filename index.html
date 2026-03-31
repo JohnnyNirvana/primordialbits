@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini PokeAPI Adventure</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel world-panel">
+        <h1>Mini PokeAPI Adventure</h1>
+        <p class="hint">Move with arrow keys / WASD and step into grass to trigger encounters.</p>
+        <div id="grid" class="grid" aria-label="Game map"></div>
+        <div class="legend">
+          <span><strong>P</strong> = Player</span>
+          <span><strong>.</strong> = Path</span>
+          <span><strong>G</strong> = Grass</span>
+        </div>
+      </section>
+
+      <section class="panel battle-panel">
+        <h2>Battle</h2>
+        <div id="battleStatus" class="status">No active encounter.</div>
+
+        <div class="teams">
+          <article class="card">
+            <h3>Your Pokémon</h3>
+            <img id="playerSprite" alt="Your Pokémon sprite" />
+            <p id="playerName">-</p>
+            <p id="playerHp">HP: -</p>
+          </article>
+
+          <article class="card">
+            <h3>Wild Pokémon</h3>
+            <img id="enemySprite" alt="Wild Pokémon sprite" />
+            <p id="enemyName">-</p>
+            <p id="enemyHp">HP: -</p>
+          </article>
+        </div>
+
+        <div class="actions">
+          <button id="attackBtn" disabled>Attack</button>
+          <button id="runBtn" disabled>Run</button>
+        </div>
+
+        <ul id="log" class="log" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
